@@ -1,5 +1,7 @@
 # ДЗ «Компьютерное зрение 3»: adversarial-шум для LeNet на MNIST
 
+![A bit of noise fools a network](docs/cover.png)
+
 **Цель.** Обучить LeNet на MNIST, взять картинку и *обучить* шум, после добавления которого сеть относит её к заданному другому классу (targeted attack).
 
 **Результат (CPU, seed = 42):**
